@@ -1,4 +1,5 @@
 You can contribute to [flightairmap.fr](http://www.flightairmap.fr) if you have an ADS-B receiver.
+_It's in Bêta state. Code for login and insert part will be available soon._
 
 You need to :
 * Create an account on [login.flightairmap.fr](https://login.flightairmap.fr/)
