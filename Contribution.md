@@ -1,4 +1,3 @@
-# Contribution
 You can contribute to [flightairmap.fr](http://www.flightairmap.fr) if you have an ADS-B receiver.
 
 You need to :
