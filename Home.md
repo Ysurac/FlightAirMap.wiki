@@ -1,9 +1,12 @@
+# Introduction
 FlightAirMap is a fork of Barrie Spotter [https://github.com/barriespotter/Web_App](https://github.com/barriespotter/Web_App) with map, airspaces, PDO and ADS-B support.
 
 Browse through the data based on a particular aircraft, airline or airport to search through the database. See extensive statistics such as most common aircraft type, airline, departure & arrival airport and busiest time of the day, or just explore flights.
 
+# Sources
 It can use as source ADS-S extended with format tsv, SBS, raw (_alpha_ support), VRS (_aircraftlist.json_), deltadb.txt from Radarcape and IVAO with format from phpVMS (_/action.php/acars/data_), whazzup,...
 
+# Index
 * [Installation](https://github.com/Ysurac/FlightAirMap/wiki/Installation)
 * [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
 * [Contribution](https://github.com/Ysurac/FlightAirMap/wiki/Contribution)
