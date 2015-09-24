@@ -1,4 +1,4 @@
-### FlightAirMap wiki
+# FlightAirMap wiki
 
 * Installation
 * Configuration
