@@ -1,5 +1,3 @@
-#Installation
-
 ## System Requirements
 
 You need to have meet the following requirements:
