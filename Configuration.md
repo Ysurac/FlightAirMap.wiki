@@ -1,5 +1,3 @@
-# Configuration
-
 ### Web install/Update ###
 (This is the recommanded way to install)
 Use install/index.php
