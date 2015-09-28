@@ -10,7 +10,7 @@ You need to :
 * Run zfamup1090 : `./zfamup1090 --net-zfam-user YourUsername --net-zfam-pass YourPassword` (add `--net-bo-ipaddr ipofbeastsource --net-bo-port portofbeastsource` if needed, default to 127.0.0.1 and 30005)
 
 ## Windows
-With Planepotter :
+With Planepotter (you need paid version):
 * Create an account on [login.flightairmap.fr](https://login.flightairmap.fr/)
 * Under sharing setup as _Custom sharing server domain/IP_ put **https://YourUsername:YourPassword@input.flightairmap.fr**
 * Check **Upload positionless data** box and in _upload_ section check only **Mode-S** box
