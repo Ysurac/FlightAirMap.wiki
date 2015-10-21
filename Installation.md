@@ -2,7 +2,7 @@
 
 You need to have meet the following requirements:
 
-* PHP version 5.2.3 or greater (5.3 or greater is recommended)
+* PHP version 5.2.3 or greater (5.3 or greater is recommended) (work also with PHP 7.0)
 * MySQL version 5.6 or greater (or MariaDB)
 * SQLite 3 (if you use ADS-B as datasource)
 * An HTTP Server such as:
