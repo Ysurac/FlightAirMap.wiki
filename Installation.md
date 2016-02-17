@@ -19,3 +19,32 @@ The follwing is a list of PHP extensions that must be installed on your server i
 * ZIP [http://php.net/zip](http://php.net/zip) needed for SBS.
 * DOM [http://php.net/dom](http://php.net/dom)
 * SimpleXML [http://php.net/simplexml](http://php.net/simplexml)
+
+## Apache configuration
+mod_rewrite MUST be enabled.
+
+example :
+
+    DocumentRoot "/var/www/flightairmap/htdocs"
+    <Directory /var/www/flightairmap/htdocs>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Order allow,deny
+        Allow from all
+    </Directory>
+
+## Nginx configuration
+
+example :
+
+    server {
+          listen 127.0.0.1;
+          server_name localhost;
+          root /var/www/flightairmap/htdocs;
+          location ~ \.php$ {
+               fastcgi_pass unix:/run/php-fpm.socket;
+               fastcgi_index index.php;
+               include /etc/nginx/fastcgi.conf;
+          }
+          include /var/www/flightairmap/htdocs/install/flightairmap-nginx-conf.include;
+    }
