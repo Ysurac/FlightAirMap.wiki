@@ -21,7 +21,7 @@ The follwing is a list of PHP extensions that must be installed on your server i
 * SimpleXML [http://php.net/simplexml](http://php.net/simplexml)
 
 ## Apache configuration
-mod_rewrite MUST be enabled.
+*mod_rewrite* MUST be enabled.
 
 example :
 
@@ -34,6 +34,8 @@ example :
     </Directory>
 
 ## Nginx configuration
+
+*rewrite* MUST be installed.
 
 example :
 
