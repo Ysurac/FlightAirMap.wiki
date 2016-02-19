@@ -4,4 +4,6 @@
 ***
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
 ***
+[Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
+***
 [Contribution](https://github.com/Ysurac/FlightAirMap/wiki/Contribution)
