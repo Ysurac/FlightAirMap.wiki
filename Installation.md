@@ -3,7 +3,7 @@
 You need to have meet the following requirements:
 
 * PHP version 5.2.3 or greater (5.3 or greater is recommended) (work also with PHP 7.0)
-* MySQL version 5.6 or greater (or MariaDB)
+* MySQL version 5.6 or greater (or MariaDB) OR PostgreSQL
 * SQLite 3 (if you use ADS-B as datasource)
 * An HTTP Server such as:
         * Apache 2.0+
@@ -11,7 +11,7 @@ You need to have meet the following requirements:
 
 ## Required Extensions
 
-The follwing is a list of PHP extensions that must be installed on your server in order for this web app to run properly:
+The following is a list of PHP extensions that must be installed on your server in order for this web app to run properly:
 
 * cURL [http://php.net/curl](http://php.net/curl) which is used to access remote sites.
 * PDO [http://php.net/pdo](http://php.net/pdo) with MySQL driver is required for database access (Maybe other databases work too, not tested). SQLite driver needed for SBS.
