@@ -18,7 +18,7 @@ It has been tested under Linux & FreeBSD.
 The following is a list of PHP extensions that must be installed on your server in order for this web app to run properly:
 
 * cURL [http://php.net/curl](http://php.net/curl) which is used to access remote sites.
-* PDO [http://php.net/pdo](http://php.net/pdo) with MySQL driver is required for database access (Maybe other databases work too, not tested). SQLite driver needed for SBS.
+* PDO [http://php.net/pdo](http://php.net/pdo) with MySQL or PostgreSQL driver is required for database access. SQLite driver needed for SBS.
 * JSON [http://php.net/json](http://php.net/json)
 * ZIP [http://php.net/zip](http://php.net/zip) needed for SBS.
 * DOM [http://php.net/dom](http://php.net/dom)
