@@ -31,7 +31,7 @@ example :
 
     DocumentRoot "/var/www/flightairmap/htdocs"
     <Directory /var/www/flightairmap/htdocs>
-        Options Indexes FollowSymLinks -MultiViews
+        Options +Indexes +FollowSymLinks -MultiViews
         AllowOverride All
         Order allow,deny
         Allow from all
