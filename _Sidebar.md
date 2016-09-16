@@ -3,6 +3,8 @@
 [Installation](https://github.com/Ysurac/FlightAirMap/wiki/Installation)
 ***
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
+* [ACARS](https://github.com/Ysurac/FlightAirMap/wiki/ACARS)
+
 ***
 [Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
 ***
