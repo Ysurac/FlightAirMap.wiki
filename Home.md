@@ -6,6 +6,9 @@ Browse through the data based on a particular aircraft, airline or airport to se
 Flights are displayed on a map that can be from : OpenStreetMap, Mapbox, MapQuest, Yandex, Bing, Google,...
 
 # Sources
+
+You **MUST** have a source. No sources are provided.
+
 It can use as source ADS-B extended with format tsv, SBS (port 30003), raw (_alpha_ support), VRS (_aircraftlist.json_), deltadb.txt from Radarcape and IVAO with format from phpVMS (_/action.php/acars/data_), whazzup,...
 
 It also support glidernet APRS source.
