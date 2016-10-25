@@ -9,7 +9,7 @@ Flights are displayed on a map that can be from : OpenStreetMap, Mapbox, MapQues
 
 You **MUST** have a source. No sources are provided.
 
-It can use as source [ADS-B](https://github.com/Ysurac/FlightAirMap/wiki/ADS-B) extended with format tsv, SBS (port 30003), raw (_alpha_ support), VRS (_aircraftlist.json_), deltadb.txt from Radarcape and IVAO with format from phpVMS (_/action.php/acars/data_), whazzup,...
+It can use as source [ADS-B](https://github.com/Ysurac/FlightAirMap/wiki/ADS-B) extended with format tsv, SBS (port 30003), raw (_alpha_ support), VRS (_aircraftlist.json_), deltadb.txt from Radarcape and IVAO with format from phpVMS (_/action.php/acars/data_), whazzup, Virtual Airlines Manager,...
 
 It also support glidernet APRS source.
 
