@@ -1,0 +1,1 @@
+To use Virtual Airlines Manager (VAM) as source, you need to copy the file **install/VAM/VAM-json.php** in your vam directory. Then use it as source: **http://yourvaminstall/VAM-json.php**.
