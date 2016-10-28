@@ -1,10 +1,14 @@
 ### Web install/Update ###
 (This is the recommanded way to install)
+
 Use **install/index.php**
+
 To keep external data updated, you need to add **scripts/update_db.php** in a cronjob (every hours for example).
 
 ### Console install ###
+
 (You should really not use this way)
+
 * Create a mysql database.
 * Populate the database with db/*.sql
 * supply **require/settings.php** with your database credentials.
