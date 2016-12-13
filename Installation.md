@@ -4,7 +4,6 @@ You need to have meet the following requirements:
 
 * PHP version 5.4 or greater (5.5.1 or greater is recommended) (work also with PHP 7.0)
 * MySQL version 5.6.1 or greater (or MariaDB) **OR** PostgreSQL with PostGIS if you want waypoints, airspace and countries data
-* SQLite 3 (if you use ADS-B as datasource)
 * An HTTP Server such as:
 
      * Apache 2.0+
@@ -18,7 +17,7 @@ It has been tested under Linux & FreeBSD.
 The following is a list of PHP extensions that must be installed on your server in order for this web app to run properly:
 
 * cURL [http://php.net/curl](http://php.net/curl) which is used to access remote sites.
-* PDO [http://php.net/pdo](http://php.net/pdo) with MySQL or PostgreSQL driver is required for database access. SQLite driver needed for SBS.
+* PDO [http://php.net/pdo](http://php.net/pdo) with MySQL or PostgreSQL driver is required for database access.
 * JSON [http://php.net/json](http://php.net/json)
 * ZIP [http://php.net/zip](http://php.net/zip) needed for SBS.
 * DOM [http://php.net/dom](http://php.net/dom)
