@@ -5,6 +5,8 @@ Browse through the data based on a particular aircraft, airline or airport to se
 
 Flights are displayed on 2D or 3D a map with layer from : OpenStreetMap, Mapbox, MapQuest, Yandex, Bing, Google,...
 
+Satellites can also be displayed on 3D map. Santa Claus is also available on december.
+
 # Sources
 
 You **MUST** have a source. No default sources are provided.
