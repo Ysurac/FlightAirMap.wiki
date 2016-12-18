@@ -1,4 +1,4 @@
-You can contribute to [flightairmap.fr](http://www.flightairmap.fr) if you have an ADS-B receiver.
+You can contribute to [real.flightairmap.fr](http://real.flightairmap.fr) if you have an ADS-B receiver.
 
 _It's in Bêta state. Source code for login and insert part will be available soon._
 
