@@ -1,9 +1,9 @@
 # Introduction
 FlightAirMap is a fork of Barrie Spotter [https://github.com/barriespotter/Web_App](https://github.com/barriespotter/Web_App) with map, airspaces, PDO and ADS-B support.
 
-Browse through the data based on a particular aircraft, airline or airport to search through the database. See extensive statistics such as most common aircraft type, airline, departure & arrival airport and busiest time of the day, or just explore flights.
+Browse through the data based on a particular aircraft, airline or airport or search through the database. See extensive statistics such as most common aircraft type, airline, departure & arrival airport and busiest time of the day, or just explore flights.
 
-Flights are displayed on 2D or 3D a map with layer from : OpenStreetMap, Mapbox, MapQuest, Yandex, Bing, Google,...
+Flights are displayed on 2D or 3D map with layer from : OpenStreetMap, Mapbox, MapQuest, Yandex, Bing, Google,...
 
 Satellites can also be displayed on 3D map. Santa Claus tracking is also available on december.
 
