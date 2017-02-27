@@ -16,5 +16,17 @@ Then run acarsdeco2:
 
 (where 127.0.0.1 is the server where **daemon-acars.php** is running, and 9999 the port configured in **install/index.php**)
 
+# dumpvdl2
+It's available here: https://github.com/szpajder/dumpvdl2
+
+It decode VDL Mode 2 and send ACARS message to an UDP server.
+
+Run **daemon-acars.php**, it's a UDP server that will listen on the port configured by **install/index.php**.
+Then run dumpvdl2:
+
+    dumpvdl2 --rtlsdr 0 --gain 40 --output-acars-pp 127.0.0.1:9999 136725000 136975000 136875000
+
+(where 127.0.0.1 is the server where **daemon-acars.php** is running, and 9999 the port configured in **install/index.php**)
+
 # SBS-3
 You can use **install/index.php** to configure a Acars SBS-3 source. The script **scripts/daemon-spotter.php** will get data.
