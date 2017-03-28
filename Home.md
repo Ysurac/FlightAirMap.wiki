@@ -19,5 +19,6 @@ It also support glidernet APRS source.
 # Index
 * [Installation](https://github.com/Ysurac/FlightAirMap/wiki/Installation)
 * [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
+* [FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
 * [Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
 * [Contribution](https://github.com/Ysurac/FlightAirMap/wiki/Contribution)
