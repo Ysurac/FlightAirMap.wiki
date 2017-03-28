@@ -5,7 +5,8 @@
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
 * [ACARS](https://github.com/Ysurac/FlightAirMap/wiki/ACARS)
 * [Virtual Airlines Manager](https://github.com/Ysurac/FlightAirMap/wiki/Virtual-Airlines-Manager)
-
+***
+[FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
 ***
 [Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
 ***
