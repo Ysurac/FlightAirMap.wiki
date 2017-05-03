@@ -3,10 +3,13 @@
 [Installation](https://github.com/Ysurac/FlightAirMap/wiki/Installation)
 ***
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
-* [ACARS](https://github.com/Ysurac/FlightAirMap/wiki/ACARS)
-* [Virtual Airlines Manager](https://github.com/Ysurac/FlightAirMap/wiki/Virtual-Airlines-Manager)
-* [IVAO](https://github.com/Ysurac/FlightAirMap/wiki/IVAO)
-* [VATSIM](https://github.com/Ysurac/FlightAirMap/wiki/VATSIM)
+***
+Sources
+* Flights
+  * [ACARS](https://github.com/Ysurac/FlightAirMap/wiki/ACARS)
+  * [Virtual Airlines Manager](https://github.com/Ysurac/FlightAirMap/wiki/Virtual-Airlines-Manager)
+  * [IVAO](https://github.com/Ysurac/FlightAirMap/wiki/IVAO)
+  * [VATSIM](https://github.com/Ysurac/FlightAirMap/wiki/VATSIM)
 ***
 [FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
 ***
