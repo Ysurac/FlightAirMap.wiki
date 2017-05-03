@@ -12,6 +12,8 @@ Sources
   * [Virtual Airlines Manager](https://github.com/Ysurac/FlightAirMap/wiki/Virtual-Airlines-Manager)
   * [IVAO](https://github.com/Ysurac/FlightAirMap/wiki/IVAO)
   * [VATSIM](https://github.com/Ysurac/FlightAirMap/wiki/VATSIM)
+* Ships
+  * [AIS NMEA](https://github.com/Ysurac/FlightAirMap/wiki/AIS-NMEA)
 ***
 [FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
 ***
