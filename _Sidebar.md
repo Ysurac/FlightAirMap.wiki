@@ -3,6 +3,7 @@
 [Installation](https://github.com/Ysurac/FlightAirMap/wiki/Installation)
 ***
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
+* [Cron job](https://github.com/Ysurac/FlightAirMap/wiki/Run-as-Cron-job)
 ***
 Sources
 * Flights
