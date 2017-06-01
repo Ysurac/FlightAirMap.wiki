@@ -5,6 +5,7 @@
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
 * [Cron job](https://github.com/Ysurac/FlightAirMap/wiki/Run-as-Cron-job)
 * [Apache](https://github.com/Ysurac/FlightAirMap/wiki/Apache-configuration)
+* [Nginx](https://github.com/Ysurac/FlightAirMap/wiki/Nginx)
 ***
 Sources
 * Flights
