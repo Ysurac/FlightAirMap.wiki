@@ -23,37 +23,5 @@ The following is a list of PHP extensions that must be installed on your server 
 * DOM [http://php.net/dom](http://php.net/dom)
 * SimpleXML [http://php.net/simplexml](http://php.net/simplexml)
 
-## Apache configuration
-*mod_rewrite* MUST be enabled: `a2enmod rewrite` on Debian/Ubuntu, *rewrite* APACHE2_MODULES flag on Gentoo.
-
-example :
-
-    DocumentRoot "/var/www/flightairmap/htdocs"
-    <Directory /var/www/flightairmap/htdocs>
-        Options +Indexes +FollowSymLinks -MultiViews
-        AllowOverride All
-        Order allow,deny
-        Allow from all
-    </Directory>
-
-## Nginx configuration
-
-*rewrite* MUST be installed.
-
-example :
-
-    server {
-          listen 127.0.0.1;
-          server_name localhost;
-          root /var/www/flightairmap/htdocs;
-          location ~ \.php$ {
-               fastcgi_pass unix:/run/php-fpm.socket;
-               fastcgi_index index.php;
-               include /etc/nginx/fastcgi.conf;
-               fastcgi_read_timeout 300;
-          }
-          include /var/www/flightairmap/htdocs/install/flightairmap-nginx-conf.include;
-    }
-
 ## Installation
 Run **install/index.php**.
