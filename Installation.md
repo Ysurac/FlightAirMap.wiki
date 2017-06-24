@@ -54,3 +54,6 @@ example :
           }
           include /var/www/flightairmap/htdocs/install/flightairmap-nginx-conf.include;
     }
+
+## Installation
+Run **install/index.php**.
