@@ -23,6 +23,7 @@ Sources
   * [AIS NMEA](https://github.com/Ysurac/FlightAirMap/wiki/AIS-NMEA)
 * Trackers
   * [APRS](https://github.com/Ysurac/FlightAirMap/wiki/APRS)
+  * [HidnSeek](https://github.com/Ysurac/FlightAirMap/wiki/HidnSeek)
 ***
 [FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
 ***
