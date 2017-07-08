@@ -1,4 +1,4 @@
-    apt-get install git mysql-server apache2 php
+    apt-get install git mysql-server apache2 php php7.0-xml
 
 edit apache conf /etc/apache2/site-available/000-default.conf
 
