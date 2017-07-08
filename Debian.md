@@ -9,3 +9,7 @@ ln -s ../mods-available/rewrite.load
     chmod 666 require/settings.php
 
     chmod 666 install/tmp data
+
+    mysql_secure_installation
+
+CREATE DATABASE `flightairmap`; GRANT ALL ON `flightairmap`.* TO 'youruser'@'localhost' IDENTIFIED BY 'yourpass';FLUSH PRIVILEGES;
