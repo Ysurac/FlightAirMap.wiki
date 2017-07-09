@@ -2,6 +2,11 @@
 
     apt-get install git mysql-server apache2 php php7.0-xml php7.0-zip php7.0-curl php7.0-mysql
 
+Get FlightAirMap from git:
+
+    cd /var/www
+    git clone http://github.com/ysurac/flightairmap
+
 edit apache conf /etc/apache2/site-available/000-default.conf
 
 Enable mod rewrite:
