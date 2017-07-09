@@ -9,7 +9,7 @@ Get FlightAirMap from git:
 
 Edit Apache conf */etc/apache2/site-available/000-default.conf*, add this in VirtualHost section:
 
-    DocumentRoot "/var/www/flightairmap/htdocs"
+    DocumentRoot "/var/www/flightairmap"
     <Directory /var/www/flightairmap/htdocs>
        Options +Indexes +FollowSymLinks -MultiViews
        AllowOverride All
