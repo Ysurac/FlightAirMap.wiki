@@ -7,8 +7,15 @@ Get FlightAirMap from git:
     cd /var/www
     git clone http://github.com/ysurac/flightairmap
 
-edit apache conf /etc/apache2/site-available/000-default.conf
+Edit Apache conf */etc/apache2/site-available/000-default.conf*, add this in VirtualHost section:
 
+    DocumentRoot "/var/www/flightairmap/htdocs"
+    <Directory /var/www/flightairmap/htdocs>
+       Options +Indexes +FollowSymLinks -MultiViews
+       AllowOverride All
+       Order allow,deny
+       Allow from all
+    </Directory>
 Enable mod rewrite:
 
     cd etc/apache2/mods-enabled
