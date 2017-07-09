@@ -18,8 +18,7 @@ Edit Apache conf */etc/apache2/site-available/000-default.conf*, add this in Vir
     </Directory>
 Enable mod rewrite:
 
-    cd etc/apache2/mods-enabled
-    ln -s ../mods-available/rewrite.load
+    a2enmod rewrite
 
 Restart apache2:
 
