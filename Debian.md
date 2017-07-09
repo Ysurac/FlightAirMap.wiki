@@ -36,7 +36,8 @@ Configure mysql/mariadb:
 
 Create database and user:
 
-    CREATE DATABASE `flightairmap`; GRANT ALL ON `flightairmap`.* TO 'youruser'@'localhost' IDENTIFIED BY 'yourpass';
+    CREATE DATABASE `flightairmap`; 
+    GRANT ALL ON `flightairmap`.* TO 'youruser'@'localhost' IDENTIFIED BY 'yourpass';
     FLUSH PRIVILEGES;
 
 Now use your browser to http://127.0.0.1/install/ (or ip of your server)
