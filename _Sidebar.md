@@ -2,6 +2,7 @@
 ***
 [Installation](https://github.com/Ysurac/FlightAirMap/wiki/Installation)
 * [Debian](https://github.com/Ysurac/FlightAirMap/wiki/Debian)
+* [Raspbian](https://github.com/Ysurac/FlightAirMap/wiki/Raspbian)
 ***
 [Configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
 * Run at startup
