@@ -31,7 +31,8 @@ Restart apache2:
 Fix permissions:
 
     chmod 666 require/settings.php
-    chmod 666 install/tmp data
+    chmod 777 install/tmp 
+    chmod 666 data
 
 Configure mysql/mariadb:
 
