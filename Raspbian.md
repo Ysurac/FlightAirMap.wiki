@@ -44,3 +44,5 @@ Then:
     FLUSH PRIVILEGES;
 
 Now use your browser to go to http://127.0.0.1/install/ (or ip of your server)
+
+Before adding it to cron, it's a good idea to run *scripts/update_db.php* in a shell.
