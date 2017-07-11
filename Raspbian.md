@@ -32,11 +32,11 @@ Fix permissions:
     chmod 666 require/settings.php
     chmod 666 install/tmp data
 
-Configure mysql/mariadb:
-
-    mysql_secure_installation
-
 Create database and user:
+
+    mysql -u root -p
+
+Then:
 
     CREATE DATABASE `flightairmap`; 
     GRANT ALL ON `flightairmap`.* TO 'youruser'@'localhost' IDENTIFIED BY 'yourpass';
