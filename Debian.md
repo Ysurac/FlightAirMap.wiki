@@ -38,6 +38,10 @@ Configure mysql/mariadb:
     mysql_secure_installation
 
 Create database and user:
+    
+    mysql -u root -p
+
+then:
 
     CREATE DATABASE `flightairmap`; 
     GRANT ALL ON `flightairmap`.* TO 'youruser'@'localhost' IDENTIFIED BY 'yourpass';
