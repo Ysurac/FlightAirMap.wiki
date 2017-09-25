@@ -10,6 +10,7 @@
   * [Cron job](https://github.com/Ysurac/FlightAirMap/wiki/Run-as-Cron-job)
 * Web Server
   * [Apache](https://github.com/Ysurac/FlightAirMap/wiki/Apache-configuration)
+  * [Lighttpd](https://github.com/Ysurac/FlightAirMap/wiki/Lighttpd)
   * [Nginx](https://github.com/Ysurac/FlightAirMap/wiki/Nginx)
 ***
 Sources
