@@ -7,6 +7,8 @@ Flights are displayed on 2D or 3D map with layer from : OpenStreetMap, Mapbox, M
 
 Satellites can also be displayed on 3D map. Santa Claus tracking is also available on december.
 
+FlightAirMap also support marine and trackers.
+
 # Sources
 
 You **MUST** have a source. No default sources are provided.
