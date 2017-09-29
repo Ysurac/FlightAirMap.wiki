@@ -10,5 +10,5 @@
 
     # apt-get install php5-cgi lighttpd
     # cp /var/www/flightairmap/install/89-flightairmap-lighttpd.conf /etc/lighttpd/conf-available
-    # lighty-enable-mod 89-flightairmap-lighttpd.conf
+    # lighty-enable-mod flightairmap-lighttpd
     # service lighttpd force-reload
