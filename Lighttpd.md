@@ -12,3 +12,5 @@
     # cp /var/www/flightairmap/install/89-flightairmap-lighttpd.conf /etc/lighttpd/conf-available
     # lighty-enable-mod flightairmap-lighttpd
     # service lighttpd force-reload
+
+You may need to change path in *89-flightairmap-lighttpd.conf*
