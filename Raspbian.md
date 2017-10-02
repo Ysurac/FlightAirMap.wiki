@@ -86,7 +86,7 @@ Install FlightAirMap:
     git clone --recursive --depth=1 http://github.com/ysurac/flightairmap
     chmod 666 flightairmap/require/settings.php
     chmod 777 flightairmap/install/tmp
-    chmod 666 flightairmap/data
+    chmod 755 flightairmap/data
     chmod 666 flightairmap/images/airlines
     ln -s /var/www/flightairmap/install/89-flightairmap-lighttpd.conf /etc/lighttpd/conf-available/
 
