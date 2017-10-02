@@ -57,7 +57,7 @@ Alter paths to match your path:
     chmod 644 /etc/systemd/system/flightairmap.service
 
 
-# Lighttpd and Dump1090
+# Install using Lighttpd and MariaDB
 
 Update and install needed packages:
 
