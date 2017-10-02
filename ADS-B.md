@@ -14,7 +14,7 @@ To receive [ADS-B](https://en.wikipedia.org/wiki/Automatic_dependent_surveillanc
 You only need to set the IP and of your receiver in the FlightAirMap install page. Use the TCP BaseStation output port or if it's not available RAW output port.
 
 ## MLAT
-If you want to see MLAT on FlighAirMap, on the Raspberry PI:
+If you want to see MLAT from flightaware on FlighAirMap, on the Raspberry PI:
 
     # piaware-config mlat-results-format "ext_basestation,listen,30106"
 
