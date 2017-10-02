@@ -64,7 +64,7 @@ Update and install needed packages:
     sudo -s
     apt-get update
     apt-get upgrade
-    apt-get install lighttpd php7.0-common php7.0-cgi php7.0-mysql php7.0-sqlite php7.0-curl php7.0 php7.0-xml php7.0-zip php7.0-gd php7.0-json mysql-server mysql-client
+    apt-get install lighttpd php7.0-common php7.0-cgi php7.0-mysql php7.0-curl php7.0 php7.0-xml php7.0-zip php7.0-gd php7.0-json mysql-server mysql-client
 
 Create MySQL root password:
 
