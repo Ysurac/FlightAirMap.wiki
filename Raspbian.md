@@ -7,7 +7,7 @@ Install git, mariadb, apache and PHP with needed modules:
 Get FlightAirMap from git:
 
     cd /var/www
-    git clone --depth=1 http://github.com/ysurac/flightairmap
+    git clone --recursive --depth=1 http://github.com/ysurac/flightairmap
 
 Edit Apache conf */etc/apache2/site-available/000-default.conf*, add this in VirtualHost section:
 
