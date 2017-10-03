@@ -78,7 +78,6 @@ Create MySQL root password and DB:
 
 Enable lighttpd modules:
 
-    lighty-enable-mod dump1090
     lighty-enable-mod fastcgi
     lighty-enable-mod fastcgi-php
     service lighttpd force-reload
