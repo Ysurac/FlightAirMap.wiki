@@ -8,7 +8,7 @@
 
 ## Debian/Raspbian
 
-    # apt-get install php5-cgi lighttpd
+    # apt-get install php7-cgi lighttpd
     # cp /var/www/flightairmap/install/89-flightairmap-lighttpd.conf /etc/lighttpd/conf-available
     # lighty-enable-mod flightairmap-lighttpd
     # service lighttpd force-reload
