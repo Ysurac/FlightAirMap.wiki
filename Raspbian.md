@@ -131,7 +131,9 @@ Add *update_db.php* in */etc/crontab*:
 
 # Script to Install using Lighttpd and MariaDB
 
-It's easy, on the raspberry pi do this after login as pi user:
+This script will install mariadb, create root pass, flightairmap database and install lighttpd with php7.
+
+It's easy, on the raspberry pi with Stretch do this after login as pi user:
 
     wget http://data.flightairmap.com/scripts/install_flightairmap_lighttpd.sh
     chmod u+x install_flightairmap_lighttpd.sh
