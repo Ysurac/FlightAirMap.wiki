@@ -64,11 +64,11 @@ Update and install needed packages:
     sudo -s
     apt-get update
     apt-get upgrade
-    apt-get install lighttpd php7.0-common php7.0-cgi php7.0-mysql php7.0-curl php7.0 php7.0-xml php7.0-zip php7.0-gd php7.0-json mysql-server mysql-client git
+    apt-get install lighttpd php7.0-common php7.0-cgi php7.0-mysql php7.0-curl php7.0 php7.0-xml php7.0-zip php7.0-gd php7.0-json mariadb-server mariadb-client git
 
 Create MySQL root password and DB:
 
-    mysql -u root -p (leave password empty)
+    sudo mysql -u root
 	
        > update mysql.user set password=password('YOUR_DB_PASSWORD') where user='root';
        > CREATE DATABASE `flightairmap`; 
@@ -78,7 +78,6 @@ Create MySQL root password and DB:
 
 Enable lighttpd modules:
 
-    lighty-enable-mod fastcgi
     lighty-enable-mod fastcgi-php
     service lighttpd force-reload
 
