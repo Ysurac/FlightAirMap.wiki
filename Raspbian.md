@@ -31,7 +31,7 @@ Fix permissions:
 
     chmod 666 require/settings.php
     chmod 777 install/tmp 
-    chmod 755 data
+    chmod 667 data
 
 Create database and user:
 
@@ -86,8 +86,8 @@ Install FlightAirMap:
     git clone --recursive --depth=1 http://github.com/ysurac/flightairmap
     chmod 666 flightairmap/require/settings.php
     chmod 777 flightairmap/install/tmp
-    chmod 755 flightairmap/data
-    chmod 755 flightairmap/images/airlines
+    chmod 667 flightairmap/data
+    chmod 667 flightairmap/images/airlines
     ln -s /var/www/flightairmap/install/89-flightairmap-lighttpd.conf /etc/lighttpd/conf-available/
 
 Alter paths to match your path:
