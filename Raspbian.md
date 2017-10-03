@@ -92,9 +92,6 @@ Install FlightAirMap:
     chmod 777 flightairmap/images/airlines
     ln -s /var/www/flightairmap/install/89-flightairmap-lighttpd.conf /etc/lighttpd/conf-available/
 
-Alter paths to match your path:
-
-    nano /etc/lighttpd/conf-available/89-flightairmap-lighttpd.conf
 
 Enable FlightAirMap module:
 
@@ -104,10 +101,6 @@ Enable FlightAirMap module:
 Add FlightAirMap service:
 
     cp /var/www/flightairmap/install/init/flightairmap.service.systemd /etc/systemd/system/flightairmap.service
-
-Alter paths to match your path:
-
-    nano /etc/systemd/system/flightairmap.service
     chmod 644 /etc/systemd/system/flightairmap.service
 
 Now use your browser to go to http://127.0.0.1/flightairmap/install/ (or ip of your server)
