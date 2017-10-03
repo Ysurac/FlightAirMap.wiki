@@ -8,6 +8,10 @@ Install git, mariadb, apache and PHP with needed modules:
 
     apt-get install git mariadb-server apache2 php5 php5-curl php5-mysql php5-gd php-pclzip
 
+Or this on Stretch:
+
+    apt-get install git mariadb-server apache2 php7.0-common php7.0-cgi php7.0-mysql php7.0-curl php7.0 php7.0-xml php7.0-zip php7.0-gd php7.0-json
+
 Get FlightAirMap from git:
 
     cd /var/www
