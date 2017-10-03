@@ -66,12 +66,15 @@ Update and install needed packages:
     apt-get upgrade
     apt-get install lighttpd php7.0-common php7.0-cgi php7.0-mysql php7.0-curl php7.0 php7.0-xml php7.0-zip php7.0-gd php7.0-json mysql-server mysql-client
 
-Create MySQL root password:
+Create MySQL root password and DB:
 
     mysql -u root -p (leave password empty)
-	update mysql.user set password=password('YOUR_DB_PASSWORD') where user='root';
-	flush privileges;
-	ctrl + z
+	
+       > update mysql.user set password=password('YOUR_DB_PASSWORD') where user='root';
+       > CREATE DATABASE `flightairmap`; 
+       > GRANT ALL ON `flightairmap`.* TO 'youruser'@'localhost' IDENTIFIED BY 'yourpass';
+       > FLUSH PRIVILEGES;
+       > ctrl + z
 
 Enable lighttpd modules:
 
