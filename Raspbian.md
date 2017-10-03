@@ -1,3 +1,7 @@
+* [Install using Apache and MariaDB](#install-using-apache-and-mariadb)
+* [Install using Lighttpd and MariaDB](#install-using-lighttpd-and-mariadb)
+* [Script to install using Lighttpd and MariaDB](#script-to-install-using-lighttpd-and-mariadb)
+
 # Install using Apache and MariaDB
 
 Install git, mariadb, apache and PHP with needed modules:
@@ -56,6 +60,14 @@ Alter paths to match your path:
     nano /etc/systemd/system/flightairmap.service
     chmod 644 /etc/systemd/system/flightairmap.service
 
+Then you can run flightairmap daemon:
+
+    systemctl enable flightairmap.service
+
+Add *update_db.php* in */etc/crontab*:
+
+    5 * * * * root php /var/www/flightairmap/scripts/update_db.php >/dev/null 2>&1
+
 
 # Install using Lighttpd and MariaDB
 
@@ -107,3 +119,40 @@ Now use your browser to go to http://127.0.0.1/flightairmap/install/ (or ip of y
 Run *scripts/update_db.php* in a shell. Then you can run flightairmap daemon:
 
     systemctl enable flightairmap.service
+
+Add *update_db.php* in */etc/crontab*:
+
+    5 * * * * root php /var/www/flightairmap/scripts/update_db.php >/dev/null 2>&1
+
+
+# Script to Install using Lighttpd and MariaDB
+
+It's easy, on the raspberry pi do this after login as pi user:
+
+    wget http://data.flightairmap.com/scripts/install_flightairmap_lighttpd.sh
+    chmod u+x install_flightairmap_lighttpd.sh
+
+Edit the file to change MariaDB root password and DB user and pass:
+
+    nano install_flightairmap_lighttpd.sh
+
+Run it:
+
+    ./install_flightairmap_lighttpd.sh
+
+
+Now go to http://raspberrypi_ip/flightairmap/install/ and use DB user and pass set in *install_flightairmap_lighttpd.sh*.
+
+On the raspberry run *update_db.php*:
+
+    sudo php /var/www/flightairmap/scripts/update_db.php
+
+Then run the daemon:
+    
+    sudo systemctl start flightairmap
+
+Add *update_db.php* in */etc/crontab*:
+
+    5 * * * * root php /var/www/flightairmap/scripts/update_db.php >/dev/null 2>&1
+
+It's all.
