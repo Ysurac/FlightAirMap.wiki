@@ -32,7 +32,7 @@ Fix permissions:
 
     chmod 666 require/settings.php
     chmod 777 install/tmp 
-    chmod 667 data
+    chmod 777 data
 
 Configure mysql/mariadb:
 
