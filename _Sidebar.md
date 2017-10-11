@@ -29,6 +29,7 @@ Sources
   * [HidnSeek](https://github.com/Ysurac/FlightAirMap/wiki/HidnSeek)
 ***
 [Translation](https://github.com/Ysurac/FlightAirMap/wiki/Translation)
+***
 [FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
 ***
 [Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
