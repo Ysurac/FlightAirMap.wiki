@@ -24,4 +24,6 @@ The following is a list of PHP extensions that must be installed on your server 
 * SimpleXML [http://php.net/simplexml](http://php.net/simplexml)
 
 ## Installation
-Run **install/index.php**.
+
+     git clone --recursive https://github.com/Ysurac/FlightAirMap 
+
