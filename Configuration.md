@@ -1,8 +1,12 @@
 ### Web install/Update ###
-(This is the recommanded way to install)
 
-Use **install/index.php**
+Configure your webserver using these pages:
+* [Apache](https://github.com/Ysurac/FlightAirMap/wiki/Apache-configuration)
+* [Lighttpd](https://github.com/Ysurac/FlightAirMap/wiki/Lighttpd)
+* [Nginx](https://github.com/Ysurac/FlightAirMap/wiki/Nginx)
 
-To keep external data updated, you need to add **scripts/update_db.php** in a cronjob (every hours for example).
+Then go to **install/index.php**
 
-To run at boot, there is some init scripts in **install/init**.
+To keep external data updated, you need to add **scripts/update_db.php** in a [cronjob](https://github.com/Ysurac/FlightAirMap/wiki/Run-as-Cron-job#update-db) (every hours for example).
+
+To run at boot, there is some [init scripts](https://github.com/Ysurac/FlightAirMap/wiki/Init) in **install/init**.
