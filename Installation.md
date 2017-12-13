@@ -25,5 +25,8 @@ The following is a list of PHP extensions that must be installed on your server 
 
 ## Installation
 
+Download files:
+
      git clone --recursive https://github.com/Ysurac/FlightAirMap 
 
+Then follow [configuration](https://github.com/Ysurac/FlightAirMap/wiki/Configuration)
