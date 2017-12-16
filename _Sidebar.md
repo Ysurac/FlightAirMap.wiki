@@ -13,6 +13,8 @@
   * [Lighttpd](https://github.com/Ysurac/FlightAirMap/wiki/Lighttpd)
   * [Nginx](https://github.com/Ysurac/FlightAirMap/wiki/Nginx)
 ***
+[Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
+***
 Sources
 * Flights
   * [ADS-B](https://github.com/Ysurac/FlightAirMap/wiki/ADS-B)
@@ -31,7 +33,5 @@ Sources
 [Translation](https://github.com/Ysurac/FlightAirMap/wiki/Translation)
 ***
 [FAQ](https://github.com/Ysurac/FlightAirMap/wiki/FAQ)
-***
-[Update](https://github.com/Ysurac/FlightAirMap/wiki/Update)
 ***
 [Contribution](https://github.com/Ysurac/FlightAirMap/wiki/Contribution)
