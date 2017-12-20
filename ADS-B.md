@@ -11,7 +11,7 @@ To receive [ADS-B](https://en.wikipedia.org/wiki/Automatic_dependent_surveillanc
 - [rtl-sdr driver](http://sdr.osmocom.org/trac/wiki/rtl-sdr)
 - [Dump1090](https://github.com/mutability/dump1090)
 
-You only need to set the IP and of your receiver in the FlightAirMap install page. Use the TCP BaseStation output port or if it's not available RAW output port.
+You only need to set the IP and of your receiver in the FlightAirMap install page. Use the TCP BaseStation output port  (30003) or if it's not available RAW output port (30002).
 
 ## MLAT
 If you want to see MLAT from flightaware on FlighAirMap, on the Raspberry PI:
