@@ -22,6 +22,7 @@ Sources
   * [Virtual Radar Server](https://github.com/Ysurac/FlightAirMap/wiki/Virtual-Radar-Server)
   * [ACARS](https://github.com/Ysurac/FlightAirMap/wiki/ACARS)
   * [Virtual Airlines Manager](https://github.com/Ysurac/FlightAirMap/wiki/Virtual-Airlines-Manager)
+  * [phpvms](https://github.com/Ysurac/FlightAirMap/wiki/phpvms)
   * [IVAO](https://github.com/Ysurac/FlightAirMap/wiki/IVAO)
   * [VATSIM](https://github.com/Ysurac/FlightAirMap/wiki/VATSIM)
 * Ships
