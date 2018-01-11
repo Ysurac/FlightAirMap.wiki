@@ -1,5 +1,5 @@
 # acarsdec
-It is available here: https://sourceforge.net/projects/acarsdec/
+It is available here: https://github.com/TLeconte/acarsdec
 Run **daemon-acars.php**, it's a UDP server that will listen on the port configured by **install/index.php**.
 Then run acarsdec:
 
