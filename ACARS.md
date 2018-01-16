@@ -3,9 +3,16 @@ It is available here: https://github.com/TLeconte/acarsdec
 Run **daemon-acars.php**, it's a UDP server that will listen on the port configured by **install/index.php**.
 Then run acarsdec:
 
-    acardec -N 127.0.0.1:9999 -r 0 131.525 131.550 131.725
+    acarsdec -N 127.0.0.1:9999 -r 0 131.525 131.550 131.725
 
 (where 127.0.0.1 is the server where **daemon-acars.php** is running, and 9999 the port configured in **install/index.php**)
+
+You can also use json output with "acarsdec json" format support. You need to do something like:
+
+    mkfifo /tmp/acarsdec
+    acarsdec -r 0 131.525 131.550 131.725 -o 4 -l /tmp/acarsdec
+
+Then using *file:///tmp/acarsdec* as host and *acarsdec json* as format, you can run **daemon-spotter.php**.
 
 # acarsdeco2
 It is available here: http://xdeco.org/?page_id=42
