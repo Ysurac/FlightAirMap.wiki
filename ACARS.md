@@ -1,5 +1,6 @@
 # acarsdec
 It is available here: https://github.com/TLeconte/acarsdec
+
 Run **daemon-acars.php**, it's a UDP server that will listen on the port configured by **install/index.php**.
 Then run acarsdec:
 
@@ -10,12 +11,23 @@ Then run acarsdec:
 You can also use json output with "acarsdec json" format support. You need to do something like:
 
     mkfifo /tmp/acarsdec
-    acarsdec -r 0 131.525 131.550 131.725 -o 4 -l /tmp/acarsdec
+    ./acarsdec -r 0 131.525 131.550 131.725 -o 4 -l /tmp/acarsdec
 
 Then using *file:///tmp/acarsdec* as host and *acarsdec json* as format, you can run **daemon-spotter.php**.
 
+# vdlm2dec
+It is available here: https://github.com/TLeconte/vdlm2dec
+
+You should use json output with "acarsdec json" format support. You need to do something like:
+
+    mkfifo /tmp/vdlm2dec
+    ./vdlm2dec -r 0 131.525 131.550 131.725 -J -l /tmp/vdlm2dec
+
+Then using *file:///tmp/vdlm2dec* as host and *acarsdec json* as format, you can run **daemon-spotter.php**.
+
 # acarsdeco2
 It is available here: http://xdeco.org/?page_id=42
+
 Run **daemon-acars.php**, it's a UDP server that will listen on the port configured by **install/index.php**.
 Then run acarsdeco2:
 
