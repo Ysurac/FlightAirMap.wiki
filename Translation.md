@@ -12,5 +12,3 @@ You also need to have the locale for the translation you want, for example to en
 ## Translate to another language
 
 You can use [Poedit](https://poedit.net/) to translate *locale/fam.pot* and create *locale/xx_XX/LC_MESSAGES/fam.po* and compile it to *locale/xx_XX/LC_MESSAGES/fam.mo*.
-
-You can also use [https://translate.google.com/toolkit/](https://translate.google.com/toolkit/) to help you translate a po.
