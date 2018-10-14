@@ -5,7 +5,7 @@ Init scripts examples for openrc, sysvinit and systemd are in **install/init**. 
 
 Copy script to systemd init directory:
 
-    cp [path to flightairmap]/install/init/flightairmap.service.systemd /etc/systemd/flightairmap.service
+    cp [path to flightairmap]/install/init/flightairmap.service.systemd /lib/systemd/system/flightairmap.service
     chmod 644 /etc/systemd/flightairmap.service
 
 Edit path to your FlightAirMap install path:
