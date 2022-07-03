@@ -3,10 +3,10 @@
 You need to have meet the following requirements:
 
 * PHP version 5.4 or greater (5.5.1 or greater is recommended) (work also with PHP 7.0)
-* MySQL version 5.6.1 or greater (or MariaDB) **OR** PostgreSQL with PostGIS if you want waypoints, airspace and countries data
+* [MySQL](https://tracker.iplocation.net/icsr/) version 5.6.1 or greater (or MariaDB) **OR** PostgreSQL with PostGIS if you want waypoints, airspace and countries data
 * An HTTP Server such as:
 
-     * Apache 2.0+
+     * [Apache 2.0+](https://tracker.iplocation.net/icsr/)
 
      * Nginx (include install/flightairmap-nginx-conf.include in server part of the config)
 
